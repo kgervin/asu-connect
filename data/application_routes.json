@@ -1,0 +1,57 @@
+{
+  "data_version": "0.1.0",
+  "status": "prototype",
+  "status_note": "Routes and URLs checked against live ASU pages in December 2026. Routes marked 'unconfirmed' are not settled by a public page; the tool tells the student to confirm with ASU Admission. Confirm all routes with the application owners before real use.",
+  "source_url": "https://admission.asu.edu/apply",
+  "tracking": {
+    "utm_source": "asu-connect",
+    "utm_medium": "mcp",
+    "utm_campaign": "start_application"
+  },
+  "routes": {
+    "undergraduate_degree": {
+      "label": "Undergraduate application",
+      "start_url": "https://admission.asu.edu/apply",
+      "online_start_url": "https://asuonline.asu.edu/admission/",
+      "transfer_start_url": "https://admission.asu.edu/apply/transfer/admission",
+      "application_url": "https://apply.apps.asu.edu/",
+      "basis": "public",
+      "source": "admission.asu.edu/apply links 'Undergraduate application' to apply.apps.asu.edu; asuonline.asu.edu/admission links 'Start Undergraduate Application' to the same host."
+    },
+    "graduate_degree": {
+      "label": "Graduate application",
+      "start_url": "https://admission.asu.edu/apply/graduate",
+      "online_start_url": "https://asuonline.asu.edu/admission/",
+      "application_url": "https://webapp4.asu.edu/dgsadmissions/Index.jsp",
+      "basis": "public",
+      "source": "admission.asu.edu/apply links 'Graduate application' to webapp4.asu.edu/dgsadmissions/Index.jsp."
+    },
+    "nondegree_without_bachelors": {
+      "label": "Undergraduate application (nondegree status)",
+      "start_url": "https://admission.asu.edu/apply/nondegree",
+      "application_url": "https://admission.asu.edu/apply/nondegree",
+      "basis": "public",
+      "source": "admission.asu.edu/apply/nondegree: 'Complete an undergraduate admission application.'"
+    },
+    "nondegree_with_bachelors": {
+      "label": "ASU application for nondegree study",
+      "start_url": "https://admission.asu.edu/apply",
+      "application_url": "https://admission.asu.edu/apply",
+      "basis": "unconfirmed",
+      "source": "admission.asu.edu/apply/nondegree describes only the undergraduate application; it does not say which application a student who already holds a bachelor's degree uses."
+    }
+  },
+  "transcripts": {
+    "rule": "ASU requires official transcripts from all previous institutions you've attended in order to process your application.",
+    "url": "https://admission.asu.edu/apply/transcripts",
+    "source": "admission.asu.edu/apply/transfer/admission, Step 04"
+  },
+  "employer_programs": {
+    "starbucks": {
+      "label": "Starbucks College Achievement Plan",
+      "url": "https://starbucks.asu.edu/",
+      "source": "Linked from asuonline.asu.edu/admission for current Starbucks partners."
+    }
+  },
+  "contact_url": "https://admission.asu.edu/contact"
+}
