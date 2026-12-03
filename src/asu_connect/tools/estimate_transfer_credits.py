@@ -26,7 +26,10 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Any, TypedDict
+from typing import Any
+
+# typing_extensions, not typing: pydantic rejects typing.TypedDict on Python < 3.12
+from typing_extensions import TypedDict
 
 from asu_connect.app import mcp
 from asu_connect.middleware import ValidationError, check_rate_limit, log_call, validate_input
