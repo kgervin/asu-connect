@@ -1,8 +1,8 @@
 {
   "data_version": "1.0.0",
-  "source_url": "https://nondegree.asu.edu/",
+  "source_url": "https://admission.asu.edu/apply/nondegree",
   "note": "MOCK DATA — values are illustrative only and do not represent official ASU tuition or enrollment figures.",
-  "advisor_url": "https://nondegree.asu.edu/contact",
+  "advisor_url": "https://admission.asu.edu/contact",
   "courses": [
     {
       "course_code": "CM 101",
@@ -18,13 +18,13 @@
       },
       "tags": ["construction", "management", "engineering"],
       "registration_steps": [
-        "Visit nondegree.asu.edu and click 'Enroll as a non-degree student'",
+        "Visit admission.asu.edu/apply/nondegree and complete an undergraduate admission application",
         "Create or sign in to your My ASU account",
         "Search for CM 101 in the course catalog",
         "Add the course to your enrollment shopping cart",
         "Submit payment — tuition is due at the time of registration"
       ],
-      "source_url": "https://nondegree.asu.edu/courses/construction-management"
+      "source_url": "https://admission.asu.edu/apply/nondegree"
     },
     {
       "course_code": "MGT 300",
@@ -40,13 +40,13 @@
       },
       "tags": ["management", "business", "leadership", "organizational"],
       "registration_steps": [
-        "Visit nondegree.asu.edu and click 'Enroll as a non-degree student'",
+        "Visit admission.asu.edu/apply/nondegree and complete an undergraduate admission application",
         "Create or sign in to your My ASU account",
         "Search for MGT 300 in the course catalog",
         "Add the course to your enrollment shopping cart",
         "Submit payment — tuition is due at the time of registration"
       ],
-      "source_url": "https://nondegree.asu.edu/courses/management"
+      "source_url": "https://admission.asu.edu/apply/nondegree"
     },
     {
       "course_code": "DAT 210",
@@ -62,13 +62,13 @@
       },
       "tags": ["data", "analytics", "business", "technology"],
       "registration_steps": [
-        "Visit nondegree.asu.edu and click 'Enroll as a non-degree student'",
+        "Visit admission.asu.edu/apply/nondegree and complete an undergraduate admission application",
         "Create or sign in to your My ASU account",
         "Search for DAT 210 in the course catalog",
         "Add the course to your enrollment shopping cart",
         "Submit payment — tuition is due at the time of registration"
       ],
-      "source_url": "https://nondegree.asu.edu/courses/data-analytics"
+      "source_url": "https://admission.asu.edu/apply/nondegree"
     }
   ]
 }

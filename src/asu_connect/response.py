@@ -9,7 +9,10 @@ Design frameworks applied here:
 """
 from __future__ import annotations
 
-from typing import Any, NotRequired, TypedDict
+from typing import Any
+
+# typing_extensions, not typing: pydantic rejects typing.TypedDict on Python < 3.12
+from typing_extensions import NotRequired, TypedDict
 
 
 class ToolResponse(TypedDict):

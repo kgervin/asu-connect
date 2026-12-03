@@ -26,7 +26,10 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Any, TypedDict
+from typing import Any
+
+# typing_extensions, not typing: pydantic rejects typing.TypedDict on Python < 3.12
+from typing_extensions import TypedDict
 
 from asu_connect.app import mcp
 from asu_connect.middleware import ValidationError, check_rate_limit, log_call, validate_input
@@ -353,10 +356,16 @@ def estimate_transfer_credits(
     else:
         remaining_text = f"you'd have {_fmt(remaining_best)} to {_fmt(remaining_worst)} credits left"
 
+    on_file = (
+        "a match in ASU Connect's sample equivalency table"
+        if equivalencies.get("status") == "sample"
+        else "an ASU equivalent on file"
+    )
+
     log_call("estimate_transfer_credits", "ok")
     return ok(
         bottom_line=(
-            f"{_fmt(confirmed)} of your {_fmt(submitted)} listed credits have an ASU equivalent on file, "
+            f"{_fmt(confirmed)} of your {_fmt(submitted)} listed credits have {on_file}, "
             f"{_fmt(pending)} need a lookup or review, and {_fmt(not_transferable)} won't transfer."
         ),
         summary=(

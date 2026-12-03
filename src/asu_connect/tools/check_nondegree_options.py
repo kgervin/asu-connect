@@ -100,8 +100,8 @@ def check_nondegree_options(
             options=[
                 "Try a different term — e.g. 'Fall 2027' or 'Summer 2027'",
                 "Try a broader subject — e.g. 'management' instead of a specific topic",
-                "Browse all non-degree courses at nondegree.asu.edu",
-                "Contact ASU non-degree enrollment at nondegree.asu.edu/contact",
+                "Read how nondegree enrollment works at admission.asu.edu/apply/nondegree",
+                "Contact ASU non-degree enrollment at admission.asu.edu/contact",
             ],
         )
 
@@ -143,7 +143,7 @@ def check_nondegree_options(
         next_steps=[
             f"Visit {best['source_url']} for full course details.",
             f"Follow the {len(best['registration_steps'])}-step registration process listed above.",
-            "Contact ASU non-degree enrollment at nondegree.asu.edu/contact if you have questions.",
+            "Contact ASU non-degree enrollment at admission.asu.edu/contact if you have questions.",
         ],
         data_version=catalog["data_version"],
     )

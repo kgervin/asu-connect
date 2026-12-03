@@ -8,7 +8,8 @@ version = "0.1.0"
 description = "MCP server exposing ASU programs, transfer credit, and non-degree options to any AI agent"
 requires-python = ">=3.11"
 dependencies = [
-    "fastmcp>=2.0",
+    "fastmcp>=4.1",  # tested with 4.1.6, including transport="http" (Streamable HTTP)
+    "typing-extensions>=4.6",  # TypedDict that pydantic accepts on Python 3.11
 ]
 
 [project.optional-dependencies]
